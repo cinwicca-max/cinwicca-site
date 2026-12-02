@@ -353,6 +353,29 @@ p.body-p strong { color: var(--gold-lt); font-weight: 500; }
 @media (prefers-reduced-motion: reduce) {
   #cosmos { display: none; }
 }
+
+/* ── Fotografias de Cintia (moldura em arco, borda dupla dourada) ── */
+.cw-photo { margin: 0 auto; max-width: 100%; text-align: center; }
+.cw-photo .cw-frame {
+  position: relative; padding: 7px; border: 1px solid var(--border-b);
+  border-radius: 999px 999px 4px 4px; background: rgba(13,16,32,0.55);
+  box-shadow: 0 18px 50px rgba(0,0,0,0.45);
+}
+.cw-photo .cw-frame::before {
+  content: ""; position: absolute; inset: 3px; border: 1px solid var(--border);
+  border-radius: 999px 999px 3px 3px; pointer-events: none; z-index: 1;
+}
+.cw-photo img {
+  display: block; width: 100%; height: auto; border-radius: 999px 999px 2px 2px;
+  filter: sepia(0.12) saturate(0.92) contrast(1.02);
+}
+.cw-photo.cw-wide .cw-frame, .cw-photo.cw-wide .cw-frame::before, .cw-photo.cw-wide img { border-radius: 3px; }
+.cw-photo figcaption {
+  font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+  color: var(--text-2); font-size: 1.02rem; margin-top: 0.9rem; letter-spacing: 0.02em;
+}
+.cw-photo figcaption::before { content: "✦  "; color: var(--gold); font-style: normal; font-size: 0.7rem; }
+.doc .cw-photo { max-width: 520px; margin: 0.5rem auto 3rem; }
 </style>
 </head>
 <body>
@@ -376,6 +399,11 @@ p.body-p strong { color: var(--gold-lt); font-weight: 500; }
   <h1 class="doc-title">A Criança Projetora<br><em>e a Nova Era</em></h1>
   <p class="doc-subtitle">como acompanhar uma pequena guia — e prepará-la, com ternura, para 2027</p>
   <p class="doc-epigraph">Há crianças que chegam correndo.<br>E há crianças que chegam observando —<br>como quem já veio para ver.</p>
+
+  <figure class="cw-photo ">
+  <div class="cw-frame"><img src="cin-caminho-floresta.jpg" alt="Cintia caminha com a filha pequena por um caminho de folhas de outono" width="1100" height="1100" loading="lazy" decoding="async"></div>
+  <figcaption>Caminhar ao lado, no ritmo dela.</figcaption>
+</figure>
 
   <!-- ── 1 ── -->
   <div class="chapter-mark">Uma aura que observa</div>
@@ -540,6 +568,11 @@ p.body-p strong { color: var(--gold-lt); font-weight: 500; }
   <p class="doc-subtitle">how to accompany a small guide — and prepare them, tenderly, for 2027</p>
   <p class="doc-epigraph">Some children arrive running.<br>And some children arrive watching —<br>as if they came here to see.</p>
 
+  <figure class="cw-photo ">
+  <div class="cw-frame"><img src="cin-caminho-floresta.jpg" alt="Cintia walking with her small daughter along an autumn path" width="1100" height="1100" loading="lazy" decoding="async"></div>
+  <figcaption>Walking beside, at their pace.</figcaption>
+</figure>
+
   <div class="chapter-mark">An aura that observes</div>
   <h2 class="chapter-title">They did not come to <em>do</em>.<br>They came to <em>see</em>.</h2>
 
@@ -694,6 +727,11 @@ p.body-p strong { color: var(--gold-lt); font-weight: 500; }
   <h1 class="doc-title">La Niña Proyectora<br><em>y la Nueva Era</em></h1>
   <p class="doc-subtitle">cómo acompañar a una pequeña guía — y prepararla, con ternura, para 2027</p>
   <p class="doc-epigraph">Hay niños que llegan corriendo.<br>Y hay niños que llegan observando —<br>como quien ya vino para ver.</p>
+
+  <figure class="cw-photo ">
+  <div class="cw-frame"><img src="cin-caminho-floresta.jpg" alt="Cintia camina con su hija pequeña por un sendero de otoño" width="1100" height="1100" loading="lazy" decoding="async"></div>
+  <figcaption>Caminar a su lado, a su ritmo.</figcaption>
+</figure>
 
   <div class="chapter-mark">Un aura que observa</div>
   <h2 class="chapter-title">No vino para <em>hacer</em>.<br>Vino para <em>ver</em>.</h2>

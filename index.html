@@ -823,7 +823,92 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--border); pa
   color: var(--text-2); font-size: 1.02rem; margin-top: 0.9rem; letter-spacing: 0.02em;
 }
 .cw-photo figcaption::before { content: "✦  "; color: var(--gold); font-style: normal; font-size: 0.7rem; }
+
+/* ── OFFERINGS: how it works, price pairs, study materials ── */
+.how-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:1.4rem; margin:0 auto 1.6rem; max-width:980px; }
+.how-step { text-align:center; padding:1.6rem 1.4rem; border:1px solid var(--border); border-radius:3px; background:rgba(212,177,90,0.03); }
+.how-num { display:block; font-family:'Cinzel',serif; color:var(--gold); font-size:1.05rem; letter-spacing:.2em; margin-bottom:.6rem; }
+.how-t { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.3rem; color:var(--gold-lt); margin-bottom:.4rem; }
+.how-b { font-size:1rem; color:var(--text-2); line-height:1.6; }
+.how-scope { max-width:760px; margin:0 auto 3.5rem; text-align:center; font-style:italic; color:var(--text-3); font-size:1rem; line-height:1.7; }
+.price-pair { border-top:1px solid var(--border); padding-top:.9rem; margin-bottom:1rem; }
+.pp-row { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; padding:.35rem 0; }
+.pp-label { font-family:'Inter',sans-serif; font-size:.74rem; letter-spacing:.08em; text-transform:uppercase; color:var(--text-2); }
+.pp-label small { color:var(--text-3); text-transform:none; letter-spacing:0; margin-left:.3rem; }
+.pp-price { font-family:'Cinzel',serif; font-size:1.15rem; font-weight:600; color:var(--gold); white-space:nowrap; }
+.service-card.follow { border-style:dashed; }
+.study-head { text-align:center; margin:5rem 0 3rem; }
+.study-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.4rem; }
+.study-card { border:1px solid var(--border); border-radius:3px; padding:1.9rem 1.7rem; background:rgba(8,9,15,0.45); display:flex; flex-direction:column; position:relative; }
+.study-card::before { content:""; position:absolute; inset:5px; border:1px solid rgba(212,177,90,0.08); pointer-events:none; }
+.study-card .st-tag { font-family:'Cinzel',serif; font-size:.64rem; letter-spacing:.26em; text-transform:uppercase; color:var(--text-3); margin-bottom:.7rem; }
+.study-card .st-name { font-family:'Cormorant Garamond',serif; font-size:1.45rem; font-weight:500; color:#fff; margin-bottom:.5rem; }
+.study-card .st-desc { font-size:1rem; color:var(--text-2); line-height:1.6; flex:1; margin-bottom:1.1rem; }
+.study-card .st-price { font-family:'Cinzel',serif; color:var(--gold); font-size:.95rem; margin-bottom:.8rem; }
+.study-card a { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); text-decoration:none; }
+.study-card a:hover { color:var(--gold-lt); }
+.fmt-hidden { display:none !important; }
+@media (max-width: 880px) { .how-strip { grid-template-columns:1fr; } }
+
+/* ── CHRISTMAS · 40% on written readings (auto-ends 6 Jan 2027) ── */
+.xmas { max-width:1040px; margin:0 auto 3.5rem; text-align:center; padding:2.6rem 2.2rem 2.2rem; position:relative;
+  border:1px solid var(--border-b); border-radius:3px;
+  background:radial-gradient(ellipse at 50% 0%, rgba(212,177,90,0.13) 0%, rgba(31,42,90,0.28) 55%, rgba(13,16,32,0.5) 100%); }
+.xmas::before { content:""; position:absolute; inset:6px; border:1px solid var(--border); pointer-events:none; }
+.xmas-eyebrow { font-family:'Cinzel',serif; font-size:.74rem; letter-spacing:.3em; text-transform:uppercase; color:var(--gold); }
+.xmas h3 { font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(1.9rem,4vw,2.6rem); color:#fff; margin:.6rem 0 .5rem; line-height:1.15; }
+.xmas h3 em { color:var(--gold-lt); }
+.xmas p { color:var(--text-2); font-size:1.08rem; line-height:1.65; max-width:680px; margin:0 auto; }
+.xmas-until { display:inline-block; margin-top:1rem; padding:.35rem 1rem; border:1px solid var(--border-b); border-radius:999px;
+  font-family:'Cinzel',serif; font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold-lt); }
+.xmas-cards { display:grid; grid-template-columns:repeat(5,1fr); gap:.8rem; margin:2rem 0 1.2rem; }
+.xmas-cards img { display:block; width:100%; height:auto; border:1px solid var(--border-b); border-radius:2px;
+  box-shadow:0 10px 26px rgba(0,0,0,.45); transition:transform .3s; }
+.xmas-cards img:hover { transform:translateY(-4px) scale(1.03); }
+.xmas-gift { font-style:italic; color:var(--text-2); font-size:1.02rem; }
+.xmas-gift a { color:var(--gold-lt); font-style:normal; font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; }
+.pp-was { color:var(--text-3); font-weight:400; font-size:.9rem; margin-right:.45rem; text-decoration:line-through; text-decoration-color:rgba(212,177,90,.6); }
+.pp-x { color:var(--gold-lt); }
+.pp-badge { font-family:'Inter',sans-serif; font-size:.6rem; letter-spacing:.08em; color:#0d1020; background:var(--gold); border-radius:999px; padding:.12rem .45rem; margin-left:.4rem; vertical-align:middle; }
+.no-xmas .xmas, .no-xmas .pp-x, .no-xmas .pp-badge, .no-xmas .xmas-only { display:none !important; }
+.no-xmas .pp-was { color:var(--gold); font-size:inherit; font-weight:600; margin:0; text-decoration:none; }
+.gift-box { margin-top:1rem; padding:1rem 1.2rem; border:1px dashed var(--border-b); border-radius:3px; }
+.gift-box label.gb-check { display:flex; gap:.7rem; align-items:center; cursor:pointer; color:var(--text); font-size:1.05rem; }
+.gift-box .gb-fields { display:none; margin-top:1rem; }
+.gift-box.open .gb-fields { display:block; }
+@media (max-width: 880px) { .xmas-cards { grid-template-columns:repeat(2,1fr); } .xmas-cards a:last-child { grid-column:1 / -1; max-width:50%; margin:0 auto; } }
+
+/* ── BOOKS: Kindle editions + paperback ── */
+.book-pair { position:relative; width:100%; max-width:380px; margin:0 auto; aspect-ratio: 1 / 1.25; }
+.book-pair a { position:absolute; display:block; text-decoration:none; }
+.book-pair img { display:block; width:100%; height:auto; border:1px solid var(--border-b); box-shadow:0 24px 60px rgba(0,0,0,.55), 0 0 50px rgba(212,177,90,.1); transition:transform .35s; }
+.book-pair a:hover img { transform:translateY(-6px); }
+.book-pair .bp-kindle { left:0; top:0; width:58%; z-index:1; }
+.book-pair .bp-print { right:0; bottom:0; width:62%; z-index:2; transform:rotate(3deg); }
+.book-pair span { display:block; margin-top:.6rem; text-align:center; font-family:'Cinzel',serif; font-size:.62rem; letter-spacing:.22em; text-transform:uppercase; color:var(--gold-lt); }
+@media (max-width: 880px) { .book-pair { max-width:300px; } }
+.books-head { text-align:center; margin-bottom:2.4rem; }
+.book-langs { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:.4rem; }
+.book-langs a { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.14em; text-transform:uppercase; text-decoration:none;
+  color:var(--gold-lt); border:1px solid var(--border-b); border-radius:2px; padding:.6rem .95rem; transition:background .3s, border-color .3s; }
+.book-langs a:hover { background:rgba(212,177,90,.12); border-color:var(--gold); }
+.book-langs a.here { background:var(--gold); color:#0d1020; border-color:var(--gold); }
+.book-row-label { font-family:'Cinzel',serif; font-size:.66rem; letter-spacing:.24em; text-transform:uppercase; color:var(--text-3); margin:1.3rem 0 .2rem; }
+.almanac-card + .almanac-card { margin-top:2rem; }
+.proj-cover { width:100%; max-width:300px; margin:0 auto; aspect-ratio: 5 / 8; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:.9rem;
+  padding:2rem 1.4rem; border:1px solid var(--border-b); box-shadow:0 24px 60px rgba(0,0,0,.55), 0 0 60px rgba(212,177,90,.12);
+  background:radial-gradient(ellipse at 50% 30%, #2a2140 0%, #141a2e 55%, #08090f 100%); position:relative; text-decoration:none; }
+.proj-cover::before { content:""; position:absolute; inset:8px; border:1px solid var(--border); }
+.proj-cover .pc-glyph { font-size:2.6rem; color:var(--gold); text-shadow:0 0 24px rgba(212,177,90,.5); }
+.proj-cover .pc-t { font-family:'Cinzel',serif; font-size:1.25rem; letter-spacing:.08em; color:#f6ecd0; line-height:1.3; }
+.proj-cover .pc-s { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.05rem; color:var(--gold-lt); }
+.proj-cover .pc-a { font-family:'Cinzel',serif; font-size:.62rem; letter-spacing:.28em; text-transform:uppercase; color:var(--gold); margin-top:.6rem; }
 </style>
+<script>
+  /* Christmas offer: 40% off written readings until the end of 6 January 2027 (UK time) */
+  window.__xmas = Date.now() < Date.UTC(2027, 0, 7, 0, 0, 0);
+  if (!window.__xmas) document.documentElement.classList.add('no-xmas');
+</script>
 </head>
 <body>
 
@@ -921,22 +1006,43 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--border); pa
 <!-- ── ALMANAQUE 2027 ── -->
 <section class="almanac-feature" id="almanac">
   <div class="wrapper">
-    <div class="almanac-card reveal">
-      <a class="almanac-cover" href="almanaque-2027.html"><img src="capa-almanaque-2027.jpg" alt="The Soul Almanac 2027 · Cinwicca" width="900" height="1440" loading="lazy" decoding="async"></a>
+    <div class="books-head reveal">
+      <span class="section-label" data-i18n="books.label">Books</span>
+      <h2 class="section-title"><span data-i18n="books.title1">To read </span><em data-i18n="books.title2">and keep</em></h2>
+    </div>
+
+    <div class="almanac-card reveal" id="book-almanac">
+      <div class="book-pair">
+        <a class="bp-kindle" href="almanaque-2027.html"><img src="capa-almanaque-2027.jpg" alt="The Soul Almanac 2027 · Kindle" width="900" height="1440" loading="lazy" decoding="async"><span data-i18n="books.tag.kindle">Kindle</span></a>
+        <a class="bp-print" href="mailto:cinwicca@gmail.com?subject=Soul%20Almanac%202027%20%C2%B7%20printed%20edition"><img src="capa-almanaque-2027-impresso.jpg" alt="O Almanaque da Alma 2027 · printed edition" width="640" height="898" loading="lazy" decoding="async"><span data-i18n="books.tag.print">Printed · A5</span></a>
+      </div>
       <div>
         <span class="section-label" data-i18n="alm.label">For the threshold of 2027</span>
         <h2 class="section-title"><span data-i18n="alm.title1">The Soul </span><em data-i18n="alm.title2">Almanac 2027</em></h2>
-        <p data-i18n="alm.body">A day-by-day companion for the year the great cycle turns. Human Design, Gene Keys and the living sky, gathered into one book to walk beside you through every week of 2027.</p>
+        <p data-i18n="alm.body"></p>
         <ul class="almanac-points">
-          <li data-i18n="alm.p1">Each day: the Sun, Earth and Moon in their gates, with one line to carry with you</li>
-          <li data-i18n="alm.p2">Each week: the Gene Key spectrum, from shadow to gift to siddhi</li>
-          <li data-i18n="alm.p3">In Portuguese, English and Spanish, on Kindle, with a printed edition of 50 copies</li>
+          <li data-i18n="alm.p1"></li>
+          <li data-i18n="alm.p2"></li>
+          <li data-i18n="alm.p3"></li>
         </ul>
+        <div class="book-row-label" data-i18n="books.kindle">Kindle edition</div><div class="book-langs"><a data-kindle-lang="pt" href="https://www.amazon.com.br/dp/B0H3H13TL3" target="_blank" rel="noopener" data-i18n="books.k.pt">Kindle</a><a data-kindle-lang="en" href="https://www.amazon.co.uk/dp/B0HSP1LN43" target="_blank" rel="noopener" data-i18n="books.k.en">Kindle</a><a data-kindle-lang="es" href="https://www.amazon.es/dp/B0HSP279HF" target="_blank" rel="noopener" data-i18n="books.k.es">Kindle</a></div>
+        <div class="book-row-label" data-i18n="books.print">Printed edition · A5</div>
         <div class="almanac-ctas">
-          <a href="almanaque-2027.html#editions" class="btn-primary" data-i18n="alm.cta1">Get the Almanac</a>
+          <a href="mailto:cinwicca@gmail.com?subject=Soul%20Almanac%202027%20%C2%B7%20printed%20edition" class="btn-primary" data-i18n="books.print.cta">Order the printed copy</a>
           <a href="almanaque-2027.html" class="btn-secondary" data-i18n="alm.cta2">Read the first pages free</a>
         </div>
-        <p class="almanac-note" data-i18n="alm.note">A gift for the Solstice and the turning of the year. The online almanac is open now, freely, so you can arrive in 2027 already in rhythm: <a href="almanac/">open it here</a>.</p>
+        <p class="almanac-note" data-i18n="alm.note"></p>
+      </div>
+    </div>
+
+    <div class="almanac-card reveal" id="book-projectors">
+      <a class="almanac-cover" href="the-sleeping-phoenix.html" data-i18n-href="proj.href"><img src="capa-age-of-projectors.jpg" alt="The Age of Projectors · Cintia de Godoy" width="640" height="960" loading="lazy" decoding="async"></a>
+      <div>
+        <span class="section-label" data-i18n="proj.label">New · Kindle</span>
+        <h2 class="section-title"><span data-i18n="proj.h1">The Age </span><em data-i18n="proj.h2">of Projectors</em></h2>
+        <p data-i18n="proj.body"></p>
+        <div class="book-row-label" data-i18n="books.kindle">Kindle edition</div><div class="book-langs"><a data-kindle-lang="pt" href="https://www.amazon.com.br/dp/B0HTQ36GP4" target="_blank" rel="noopener" data-i18n="books.k.pt">Kindle</a><a data-kindle-lang="en" href="https://www.amazon.co.uk/dp/B0HVKT3DC7" target="_blank" rel="noopener" data-i18n="books.k.en">Kindle</a><a data-kindle-lang="es" href="https://www.amazon.es/dp/B0HTSJXGN5" target="_blank" rel="noopener" data-i18n="books.k.es">Kindle</a></div>
+        <p class="almanac-note"><a href="the-sleeping-phoenix.html" data-i18n-href="proj.href" data-i18n="proj.read">Read the essay that began it →</a></p>
       </div>
     </div>
   </div>
@@ -964,96 +1070,132 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--border); pa
       <h2 class="section-title"><span data-i18n="offer.title1">Choose </span><em data-i18n="offer.title2">your path</em></h2>
       <p class="section-body" data-i18n="offer.body">Each reading is a bespoke act of witnessing. Select the depth that calls to you.</p>
     </div>
+    <div class="xmas reveal" id="christmas">
+      <div class="xmas-eyebrow" data-i18n="xmas.eyebrow">Christmas · Winter Solstice</div>
+      <h3 data-i18n="xmas.title">Every written reading, <em>40% off</em></h3>
+      <p data-i18n="xmas.body"></p>
+      <span class="xmas-until" data-i18n="xmas.until"></span>
+      <div class="xmas-cards"><a href="#form" data-gift-key="area"><img data-i18n-src="gc.img.area" src="gift-cards/en-area.jpg" alt="" width="700" height="440" loading="lazy" decoding="async"></a><a href="#form" data-gift-key="one"><img data-i18n-src="gc.img.one" src="gift-cards/en-one.jpg" alt="" width="700" height="440" loading="lazy" decoding="async"></a><a href="#form" data-gift-key="soul"><img data-i18n-src="gc.img.soul" src="gift-cards/en-soul.jpg" alt="" width="700" height="440" loading="lazy" decoding="async"></a><a href="#form" data-gift-key="solar"><img data-i18n-src="gc.img.solar" src="gift-cards/en-solar.jpg" alt="" width="700" height="440" loading="lazy" decoding="async"></a><a href="#form" data-gift-key="child"><img data-i18n-src="gc.img.child" src="gift-cards/en-child.jpg" alt="" width="700" height="440" loading="lazy" decoding="async"></a></div>
+      <p class="xmas-gift" data-i18n="xmas.gift"></p>
+    </div>
+
+    <div class="how-strip reveal">
+      <div class="how-step"><span class="how-num">I</span><div class="how-t" data-i18n="how.s1.t"></div><div class="how-b" data-i18n="how.s1.b"></div></div>
+      <div class="how-step"><span class="how-num">II</span><div class="how-t" data-i18n="how.s2.t"></div><div class="how-b" data-i18n="how.s2.b"></div></div>
+      <div class="how-step"><span class="how-num">III</span><div class="how-t" data-i18n="how.s3.t"></div><div class="how-b" data-i18n="how.s3.b"></div></div>
+    </div>
+    <p class="how-scope reveal" data-i18n="how.scope"></p>
+
     <div class="services-grid">
 
       <div class="service-card reveal">
         <span class="service-icon">✧</span>
-        <div class="service-name" data-i18n="svc.area.name">Area of Life Question</div>
-        <div class="service-desc" data-i18n="svc.area.desc">A focused reading to help you understand and move forward in one specific area of your life. Clarity on a single situation.</div>
-        <div class="service-price"><span data-i18n="price.222">£55</span><span class="persession" data-i18n="svc.persession">/ session</span></div>
+        <div class="service-name" data-i18n="svc.area.name"></div>
+        <div class="service-desc" data-i18n="svc.area.desc"></div>
+        <div class="price-pair">
+          <div class="pp-row"><span class="pp-label" data-i18n="fmt.written">Written · PDF</span><span class="pp-price"><s class="pp-was" data-i18n="price.area.w"></s><span class="pp-x" data-i18n="price.area.x"></span><span class="pp-badge">−40%</span></span></div>
+          <div class="pp-row"><span class="pp-label"><span data-i18n="fmt.session">Written + live session</span><small>45 min</small></span><span class="pp-price" data-i18n="price.area.s"></span></div>
+        </div>
         <details class="service-example" open>
           <summary data-i18n="svc.example">See an example</summary>
-          <div class="service-example-body"><a href="samples/area-of-life-question.html" style="color:var(--gold); text-decoration:underline; text-decoration-color:var(--gold-dk); text-underline-offset:3px;" data-i18n="svc.example.area.link">Read the full sample reading →</a></div>
+          <div class="service-example-body"><a href="samples/area-of-life-question.html" style="color:var(--gold); text-decoration:underline; text-decoration-color:var(--gold-dk); text-underline-offset:3px;" data-i18n="svc.example.link">Read the full sample reading →</a></div>
         </details>
       </div>
 
       <div class="service-card reveal">
-        <span class="service-icon">♈</span>
-        <div class="service-name" data-i18n="svc.natal.name">Natal Astrology Reading</div>
-        <div class="service-desc" data-i18n="svc.natal.desc">A deep dive into your birth chart — your innate gifts, emotional patterns, life themes, and the timing of your biggest transformations.</div>
-        <div class="service-price"><span data-i18n="price.444">£111</span><span class="persession" data-i18n="svc.persession">/ session</span></div>
+        <span class="service-icon">♈ ◈</span>
+        <div class="service-name" data-i18n="svc.one.name"></div>
+        <div class="service-desc" data-i18n="svc.one.desc"></div>
+        <div class="price-pair">
+          <div class="pp-row"><span class="pp-label" data-i18n="fmt.written">Written · PDF</span><span class="pp-price"><s class="pp-was" data-i18n="price.one.w"></s><span class="pp-x" data-i18n="price.one.x"></span><span class="pp-badge">−40%</span></span></div>
+          <div class="pp-row"><span class="pp-label"><span data-i18n="fmt.session">Written + live session</span><small>60 min</small></span><span class="pp-price" data-i18n="price.one.s"></span></div>
+        </div>
         <details class="service-example">
           <summary data-i18n="svc.example">See an example</summary>
-          <div class="service-example-body"><em class="placeholder" data-i18n="svc.example.natal">A sample reading for this offering will be added here shortly.</em></div>
-        </details>
-      </div>
-
-      <div class="service-card reveal">
-        <span class="service-icon">◈</span>
-        <div class="service-name" data-i18n="svc.hd1.name">Human Design — Initial</div>
-        <div class="service-desc" data-i18n="svc.hd1.desc">Your energy type, strategy, and authority. A first deep encounter with how you are designed to make decisions and move through the world.</div>
-        <div class="service-price"><span data-i18n="price.444">£111</span><span class="persession" data-i18n="svc.persession">/ session</span></div>
-        <details class="service-example">
-          <summary data-i18n="svc.example">See an example</summary>
-          <div class="service-example-body"><em class="placeholder" data-i18n="svc.example.hd1">A sample reading for this offering will be added here shortly.</em></div>
-        </details>
-      </div>
-
-      <div class="service-card reveal">
-        <span class="service-icon">◈◈</span>
-        <div class="service-name" data-i18n="svc.hd2.name">Human Design — Full</div>
-        <div class="service-desc" data-i18n="svc.hd2.desc">Complete Human Design analysis: centres, channels, gates, profile, and conditioning. Deep transformation and realignment.</div>
-        <div class="service-price"><span data-i18n="price.555">£222</span><span class="persession" data-i18n="svc.persession">/ session</span></div>
-        <details class="service-example">
-          <summary data-i18n="svc.example">See an example</summary>
-          <div class="service-example-body"><em class="placeholder" data-i18n="svc.example.hd2">A sample reading for this offering will be added here shortly.</em></div>
+          <div class="service-example-body"><em class="placeholder" data-i18n="svc.example.soon">A sample reading for this offering will be added here shortly.</em></div>
         </details>
       </div>
 
       <div class="service-card reveal">
         <span class="service-icon">✦</span>
-        <div class="service-name" data-i18n="svc.soul.name">Soul Blueprint</div>
-        <div class="service-desc" data-i18n="svc.soul.desc">A synthesis reading weaving Astrology, Human Design, and Numerology together — the complete map of your Soul's design and direction.</div>
-        <div class="service-price"><span data-i18n="price.555">£222</span><span class="persession" data-i18n="svc.persession">/ session</span></div>
+        <div class="service-name" data-i18n="svc.soul.name"></div>
+        <div class="service-desc" data-i18n="svc.soul.desc"></div>
+        <div class="price-pair">
+          <div class="pp-row"><span class="pp-label" data-i18n="fmt.written">Written · PDF</span><span class="pp-price"><s class="pp-was" data-i18n="price.soul.w"></s><span class="pp-x" data-i18n="price.soul.x"></span><span class="pp-badge">−40%</span></span></div>
+          <div class="pp-row"><span class="pp-label"><span data-i18n="fmt.session">Written + live session</span><small>90 min</small></span><span class="pp-price" data-i18n="price.soul.s"></span></div>
+        </div>
         <details class="service-example" open>
           <summary data-i18n="svc.example">See an example</summary>
-          <div class="service-example-body"><a href="samples/blueprint-of-the-soul.html" style="color:var(--gold); text-decoration:underline; text-decoration-color:var(--gold-dk); text-underline-offset:3px;" data-i18n="svc.example.soul.link">Read the full sample reading →</a></div>
-        </details>
-      </div>
-
-      <div class="service-card reveal">
-        <span class="service-icon">❋</span>
-        <div class="service-name" data-i18n="svc.karma.name">Karmic Patterns</div>
-        <div class="service-desc" data-i18n="svc.karma.desc">Ancestral and lineage work. Understanding the patterns you carry from your family line — and those ready to be released through you.</div>
-        <div class="service-price"><span data-i18n="price.555">£222</span><span class="persession" data-i18n="svc.persession">/ session</span></div>
-        <details class="service-example">
-          <summary data-i18n="svc.example">See an example</summary>
-          <div class="service-example-body"><em class="placeholder" data-i18n="svc.example.karma">A sample reading for this offering will be added here shortly.</em></div>
+          <div class="service-example-body"><a href="samples/blueprint-of-the-soul.html" style="color:var(--gold); text-decoration:underline; text-decoration-color:var(--gold-dk); text-underline-offset:3px;" data-i18n="svc.example.link">Read the full sample reading →</a></div>
         </details>
       </div>
 
       <div class="service-card reveal">
         <span class="service-icon">☀</span>
-        <div class="service-name" data-i18n="svc.solar.name">Solar Return</div>
-        <div class="service-desc" data-i18n="svc.solar.desc">Astrology and gate activations for your year ahead. Aligning with your cycles and timing — understanding what this year is truly for.</div>
-        <div class="service-price"><span data-i18n="price.444">£111</span><span class="persession" data-i18n="svc.persession">/ session</span></div>
+        <div class="service-name" data-i18n="svc.solar.name"></div>
+        <div class="service-desc" data-i18n="svc.solar.desc"></div>
+        <div class="price-pair">
+          <div class="pp-row"><span class="pp-label" data-i18n="fmt.written">Written · PDF</span><span class="pp-price"><s class="pp-was" data-i18n="price.solar.w"></s><span class="pp-x" data-i18n="price.solar.x"></span><span class="pp-badge">−40%</span></span></div>
+          <div class="pp-row"><span class="pp-label"><span data-i18n="fmt.session">Written + live session</span><small>60 min</small></span><span class="pp-price" data-i18n="price.solar.s"></span></div>
+        </div>
         <details class="service-example">
           <summary data-i18n="svc.example">See an example</summary>
-          <div class="service-example-body"><em class="placeholder" data-i18n="svc.example.solar">A sample reading for this offering will be added here shortly.</em></div>
+          <div class="service-example-body"><em class="placeholder" data-i18n="svc.example.soon">A sample reading for this offering will be added here shortly.</em></div>
         </details>
       </div>
 
       <div class="service-card reveal" style="border-color:rgba(182,122,143,0.4);">
-        <span class="service-icon" style="color:var(--rose);">☘</span>
-        <div class="service-name" data-i18n="svc.child.name">Child's Blueprint</div>
-        <div class="service-desc" data-i18n="svc.child.desc">Raising a child without understanding their Human Design is like assembling furniture without the instructions. Understand your child's unique design — and guide them with confidence.</div>
-        <div class="service-price"><span data-i18n="price.555">£222</span><span class="persession" data-i18n="svc.persession">/ session</span></div>
-        <details class="service-example">
+        <span class="service-icon">☘</span>
+        <div class="service-name" data-i18n="svc.child.name"></div>
+        <div class="service-desc" data-i18n="svc.child.desc"></div>
+        <div class="price-pair">
+          <div class="pp-row"><span class="pp-label" data-i18n="fmt.written">Written · PDF</span><span class="pp-price"><s class="pp-was" data-i18n="price.child.w"></s><span class="pp-x" data-i18n="price.child.x"></span><span class="pp-badge">−40%</span></span></div>
+          <div class="pp-row"><span class="pp-label"><span data-i18n="fmt.session">Written + live session</span><small>60 min</small></span><span class="pp-price" data-i18n="price.child.s"></span></div>
+        </div>
+        <details class="service-example" open>
           <summary data-i18n="svc.example">See an example</summary>
-          <div class="service-example-body"><em class="placeholder" data-i18n="svc.example.child">A sample reading for this offering will be added here shortly.</em></div>
+          <div class="service-example-body"><a href="samples/childs-blueprint.html" style="color:var(--gold); text-decoration:underline; text-decoration-color:var(--gold-dk); text-underline-offset:3px;" data-i18n="svc.example.link">Read the full sample reading →</a></div>
         </details>
       </div>
 
+      <div class="service-card follow reveal">
+        <span class="service-icon">☾</span>
+        <div class="service-name" data-i18n="svc.follow.name"></div>
+        <div class="service-desc" data-i18n="svc.follow.desc"></div>
+        <div class="price-pair">
+          <div class="pp-row"><span class="pp-label"><span data-i18n="fmt.live">Live session</span><small>45 min</small></span><span class="pp-price" data-i18n="price.follow"></span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ── STUDY MATERIALS ── -->
+    <div class="study-head reveal" id="study">
+      <span class="section-label" data-i18n="study.label">Study Materials</span>
+      <h2 class="section-title"><span data-i18n="study.title1">Learn to read </span><em data-i18n="study.title2">the sky</em></h2>
+      <p class="section-body" data-i18n="study.body"></p>
+    </div>
+    <div class="study-grid">
+      <div class="study-card reveal">
+        <div class="st-tag">✦ 2027</div>
+        <div class="st-name" data-i18n="study.alm.name"></div>
+        <div class="st-desc" data-i18n="study.alm.desc"></div>
+        <a href="almanaque-2027.html#editions" data-i18n="study.alm.cta">See the editions →</a>
+      </div>
+      <div class="study-card reveal">
+        <div class="st-tag" data-i18n="study.soon">In preparation</div>
+        <div class="st-name" data-i18n="study.signs.name"></div>
+        <div class="st-desc" data-i18n="study.signs.desc"></div>
+        <div class="st-price" data-i18n="study.signs.price"></div>
+        <a href="#gift" data-i18n="study.notify">Tell me when it is ready →</a>
+      </div>
+      <div class="study-card reveal">
+        <div class="st-tag" data-i18n="study.soon">In preparation</div>
+        <div class="st-name" data-i18n="study.gen.name"></div>
+        <div class="st-desc" data-i18n="study.gen.desc"></div>
+        <div class="st-price" data-i18n="study.gen.price"></div>
+        <a href="#gift" data-i18n="study.notify">Tell me when it is ready →</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1420,69 +1562,79 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--border); pa
       <div class="form-group">
         <label class="form-label"><span data-i18n="form.service">What are you looking for?</span> <span class="req">*</span></label>
         <span class="form-hint" data-i18n="form.service.hint">Choose the offering that resonates most deeply with you right now.</span>
-        <div class="services-radio">
+        <div class="services-radio" id="svcRadios">
           <div class="service-radio-item">
-            <input type="radio" name="service" id="s1" value="Area of Life Question" data-svc-name="svc.area.name" data-svc-price="price.222">
+            <input type="radio" name="service" id="s1" value="area" data-key="area">
             <label class="service-radio-label" for="s1">
-              <span class="srl-name" data-i18n="svc.area.name">Area of Life Question</span>
-              <span class="srl-price" data-i18n="price.222">£55</span>
-              <span class="srl-desc" data-i18n="svc.area.short">Clarity about a specific situation</span>
+              <span class="srl-name" data-i18n="svc.area.name"></span>
+              <span class="srl-desc" data-i18n="svc.area.short"></span>
             </label>
           </div>
           <div class="service-radio-item">
-            <input type="radio" name="service" id="s2" value="Natal Astrology Reading" data-svc-name="svc.natal.name" data-svc-price="price.444">
+            <input type="radio" name="service" id="s2" value="one" data-key="one">
             <label class="service-radio-label" for="s2">
-              <span class="srl-name" data-i18n="svc.natal.name">Natal Astrology Reading</span>
-              <span class="srl-price" data-i18n="price.444">£111</span>
-              <span class="srl-desc" data-i18n="svc.natal.short">Your birth chart in depth</span>
+              <span class="srl-name" data-i18n="svc.one.name"></span>
+              <span class="srl-desc" data-i18n="svc.one.short"></span>
             </label>
           </div>
           <div class="service-radio-item">
-            <input type="radio" name="service" id="s3" value="Human Design - Initial" data-svc-name="svc.hd1.name" data-svc-price="price.444">
+            <input type="radio" name="service" id="s3" value="soul" data-key="soul">
             <label class="service-radio-label" for="s3">
-              <span class="srl-name" data-i18n="svc.hd1.name">Human Design — Initial</span>
-              <span class="srl-price" data-i18n="price.444">£111</span>
-              <span class="srl-desc" data-i18n="svc.hd1.short">Your type, strategy & authority</span>
+              <span class="srl-name" data-i18n="svc.soul.name"></span>
+              <span class="srl-desc" data-i18n="svc.soul.short"></span>
             </label>
           </div>
           <div class="service-radio-item">
-            <input type="radio" name="service" id="s4" value="Human Design - Full" data-svc-name="svc.hd2.name" data-svc-price="price.555">
+            <input type="radio" name="service" id="s4" value="solar" data-key="solar">
             <label class="service-radio-label" for="s4">
-              <span class="srl-name" data-i18n="svc.hd2.name">Human Design — Full</span>
-              <span class="srl-price" data-i18n="price.555">£222</span>
-              <span class="srl-desc" data-i18n="svc.hd2.short">Complete HD analysis</span>
+              <span class="srl-name" data-i18n="svc.solar.name"></span>
+              <span class="srl-desc" data-i18n="svc.solar.short"></span>
             </label>
           </div>
           <div class="service-radio-item">
-            <input type="radio" name="service" id="s5" value="Soul Blueprint" data-svc-name="svc.soul.name" data-svc-price="price.555">
+            <input type="radio" name="service" id="s5" value="child" data-key="child">
             <label class="service-radio-label" for="s5">
-              <span class="srl-name" data-i18n="svc.soul.name">Soul Blueprint</span>
-              <span class="srl-price" data-i18n="price.555">£222</span>
-              <span class="srl-desc" data-i18n="svc.soul.short">Astrology + HD + Numerology</span>
+              <span class="srl-name" data-i18n="svc.child.name"></span>
+              <span class="srl-desc" data-i18n="svc.child.short"></span>
             </label>
           </div>
           <div class="service-radio-item">
-            <input type="radio" name="service" id="s6" value="Karmic Patterns" data-svc-name="svc.karma.name" data-svc-price="price.555">
+            <input type="radio" name="service" id="s6" value="follow" data-key="follow">
             <label class="service-radio-label" for="s6">
-              <span class="srl-name" data-i18n="svc.karma.name">Karmic Patterns</span>
-              <span class="srl-price" data-i18n="price.555">£222</span>
-              <span class="srl-desc" data-i18n="svc.karma.short">Ancestral & lineage work</span>
+              <span class="srl-name" data-i18n="svc.follow.name"></span>
+              <span class="srl-desc" data-i18n="svc.follow.short"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="gift-box" id="giftBox">
+          <label class="gb-check"><input type="checkbox" id="isGift" name="is-gift" value="yes"> <span data-i18n="form.gift">This reading is a gift</span></label>
+          <div class="gb-fields">
+            <span class="form-hint" data-i18n="form.gift.hint"></span>
+            <input class="form-input" type="text" id="giftFor" name="gift-for" data-i18n-ph="form.gift.for.ph" placeholder="Name of the person receiving it">
+            <input class="form-input" type="text" id="giftFrom" name="gift-from" data-i18n-ph="form.gift.from.ph" placeholder="From (as it should appear on the card)" style="margin-top:.6rem;">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group" id="formatGroup">
+        <label class="form-label"><span data-i18n="form.format">Format</span> <span class="req">*</span></label>
+        <span class="form-hint" data-i18n="form.format.hint"></span>
+        <div class="services-radio">
+          <div class="service-radio-item" id="fmtWItem">
+            <input type="radio" name="format" id="fmtW" value="written">
+            <label class="service-radio-label" for="fmtW">
+              <span class="srl-name" data-i18n="fmt.written">Written · PDF</span>
+              <span class="srl-price" id="fmtWPrice"></span>
             </label>
           </div>
           <div class="service-radio-item">
-            <input type="radio" name="service" id="s7" value="Solar Return" data-svc-name="svc.solar.name" data-svc-price="price.444">
-            <label class="service-radio-label" for="s7">
-              <span class="srl-name" data-i18n="svc.solar.name">Solar Return</span>
-              <span class="srl-price" data-i18n="price.444">£111</span>
-              <span class="srl-desc" data-i18n="svc.solar.short">Your year ahead in cycles</span>
-            </label>
-          </div>
-          <div class="service-radio-item">
-            <input type="radio" name="service" id="s8" value="Child's Blueprint" data-svc-name="svc.child.name" data-svc-price="price.555">
-            <label class="service-radio-label" for="s8">
-              <span class="srl-name" data-i18n="svc.child.name">Child's Blueprint</span>
-              <span class="srl-price" data-i18n="price.555">£222</span>
-              <span class="srl-desc" data-i18n="svc.child.short">Your child's Human Design</span>
+            <input type="radio" name="format" id="fmtS" value="session">
+            <label class="service-radio-label" for="fmtS">
+              <span class="srl-name" id="fmtSName" data-i18n="fmt.session">Written + live session</span>
+              <span class="srl-price" id="fmtSPrice"></span>
             </label>
           </div>
         </div>
@@ -1662,6 +1814,7 @@ if (soulFormEl) {
     const name = document.getElementById('name').value;
     const dob = document.getElementById('dob').value;
     const service = document.querySelector('input[name="service"]:checked');
+    const format = document.querySelector('input[name="format"]:checked');
     const L = getDict();
 
     if (!email || !name || !dob) {
@@ -1672,10 +1825,20 @@ if (soulFormEl) {
       alert(L['alert.service'] || 'Please select a service offering.');
       return;
     }
+    if (!format) {
+      alert(L['alert.format'] || 'Please choose a format.');
+      return;
+    }
 
-    const svcName = stripHtml(L[service.dataset.svcName] || service.value || '');
-    const svcPrice = stripHtml(L[service.dataset.svcPrice] || '');
-    const serviceLabel = `${svcName} – ${svcPrice}`;
+    const k = service.dataset.key;
+    const svcName = stripHtml(L['svc.' + k + '.name'] || k);
+    const isFollow = k === 'follow';
+    const fmtName = stripHtml(L[isFollow ? 'fmt.live' : (format.value === 'written' ? 'fmt.written' : 'fmt.session')] || format.value);
+    const svcPrice = stripHtml(L[isFollow ? 'price.follow' : ('price.' + k + (format.value === 'written' ? (window.__xmas ? '.x' : '.w') : '.s'))] || '') + ((window.__xmas && !isFollow && format.value === 'written') ? ' (Christmas −40%)' : '');
+    const isGift = document.getElementById('isGift') && document.getElementById('isGift').checked;
+    const giftFor = isGift ? document.getElementById('giftFor').value : '';
+    const giftFrom = isGift ? document.getElementById('giftFrom').value : '';
+    const serviceLabel = `${svcName} · ${fmtName} – ${svcPrice}`;
 
     const data = {
       email: email,
@@ -1688,7 +1851,10 @@ if (soulFormEl) {
       priorKnowledge: document.getElementById('priorKnowledge').value,
       expectations: document.getElementById('expectations').value,
       freeSpace: document.getElementById('freeSpace').value,
-      needSupport: document.getElementById('needSupport').value
+      needSupport: document.getElementById('needSupport').value,
+      'is-gift': isGift ? 'yes' : 'no',
+      'gift-for': giftFor,
+      'gift-from': giftFrom
     };
 
     const mailBody =
@@ -1701,6 +1867,7 @@ Place of Birth: ${data.pob}
 Time of Birth: ${data.tob}
 
 Service Requested: ${data.service}
+Gift: ${isGift ? 'YES — for ' + giftFor + ', from ' + giftFrom : 'no'}
 
 WHERE I AM IN MY LIFE:
 ${data.lifeNow}
@@ -1725,6 +1892,55 @@ ${data.needSupport}
     });
   });
 }
+
+// ── GIFT TOGGLE + gift-card thumbnails preselect the reading ──
+(function () {
+  const box = document.getElementById('giftBox'), cb = document.getElementById('isGift');
+  if (cb) cb.addEventListener('change', function () { box.classList.toggle('open', cb.checked); });
+  document.querySelectorAll('[data-gift-key]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      const r = document.querySelector('input[name="service"][data-key="' + a.dataset.giftKey + '"]');
+      if (r) { r.checked = true; r.dispatchEvent(new Event('change')); }
+      const w = document.getElementById('fmtW'); if (w) w.checked = true;
+      if (cb) { cb.checked = true; box.classList.add('open'); }
+    });
+  });
+})();
+
+// ── FORMAT PRICES (follow the chosen reading and language) ──
+function updateFormat() {
+  const sel = document.querySelector('input[name="service"]:checked');
+  const wItem = document.getElementById('fmtWItem');
+  const wP = document.getElementById('fmtWPrice'), sP = document.getElementById('fmtSPrice'), sN = document.getElementById('fmtSName');
+  if (!wP) return;
+  const L = getDict();
+  const k = sel ? sel.dataset.key : null;
+  if (k === 'follow') {
+    wItem.classList.add('fmt-hidden');
+    document.getElementById('fmtW').checked = false;
+    document.getElementById('fmtS').checked = true;
+    sN.setAttribute('data-i18n', 'fmt.live'); sN.innerHTML = L['fmt.live'] || '';
+    sP.setAttribute('data-i18n', 'price.follow'); sP.innerHTML = L['price.follow'] || '';
+    wP.removeAttribute('data-i18n'); wP.innerHTML = '';
+    return;
+  }
+  wItem.classList.remove('fmt-hidden');
+  sN.setAttribute('data-i18n', 'fmt.session'); sN.innerHTML = L['fmt.session'] || '';
+  if (k) {
+    const wk = 'price.' + k + (window.__xmas ? '.x' : '.w');
+    wP.setAttribute('data-i18n', wk); wP.innerHTML = L[wk] || '';
+    sP.setAttribute('data-i18n', 'price.' + k + '.s'); sP.innerHTML = L['price.' + k + '.s'] || '';
+  } else {
+    wP.removeAttribute('data-i18n'); sP.removeAttribute('data-i18n'); wP.innerHTML = ''; sP.innerHTML = '';
+  }
+}
+document.querySelectorAll('input[name="service"]').forEach(function (r) { r.addEventListener('change', updateFormat); });
+document.addEventListener('DOMContentLoaded', function () {
+  updateFormat();
+  document.querySelectorAll('.lang-switch button').forEach(function (b) {
+    b.addEventListener('click', function () { setTimeout(updateFormat, 0); });
+  });
+});
 
 // ── GIFT / CARTA DAS EMOÇÕES ──
 

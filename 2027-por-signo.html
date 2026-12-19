@@ -129,11 +129,11 @@ details{border-bottom:1px solid var(--border);padding:1rem 0}summary{cursor:poin
 <div id="pres" hidden><div class="g2"><div class="f"><label for="para" data-i18n="l.for">Para quem é</label><input id="para" name="para" type="text" ></div><div class="f"><label for="de" data-i18n="l.from">Assinado por</label><input id="de" name="de" type="text" ></div></div><div class="f" style="margin-top:.9rem"><label for="palavras" data-i18n="l.words">Algumas palavras para o cartão</label><textarea id="palavras" name="palavras"></textarea></div></div></fieldset>
 <div class="g3"><div class="f"><label for="nome" data-i18n="l.name">O seu nome</label><input id="nome" name="nome" type="text" autocomplete="name"></div><div class="f"><label for="email" data-i18n="l.email">O seu e-mail</label><input id="email" name="email" type="email" autocomplete="email"></div><div class="f"><label for="moeda" data-i18n="l.cur">Moeda</label><select id="moeda" name="moeda"><option value="BRL">R$</option><option value="GBP">£</option><option value="EUR">€</option></select></div></div>
 <div class="tot"><span data-i18n="total">Total</span><b id="tot"></b></div><p id="erro" role="alert" hidden data-i18n="err">Preencha o nome, o e-mail e os signos, ou marque que prefere que eu calcule e conte-me a data de nascimento.</p>
-<button class="btn btn-gold" type="submit" data-i18n="send">Enviar o pedido</button><p class="note" data-i18n="priv">Uso estes dados só para preparar o seu pedido.</p></form>
+<div class="enc"><strong data-i18n="privt">Como uso os seus dados</strong><p data-i18n="priv" style="font-size:1.02rem;margin-top:.3rem;color:var(--text)">Uso estes dados só para preparar e enviar o seu pedido. Não os vendo nem os uso para publicidade. Eles chegam a mim pela Netlify, que opera este formulário, e por e-mail; o pagamento é feito fora daqui, e nunca vejo o número do seu cartão. Apago os dados de nascimento 12 meses depois da entrega, ou antes, se você pedir. <a href="privacidade.html" target="_blank">Ler o aviso de privacidade completo</a>.</p></div><button class="btn btn-gold" type="submit" data-i18n="send">Enviar o pedido</button></form>
 <div class="final ok" id="ok" tabindex="-1" hidden><h2 data-i18n="ok.t">Recebi o seu pedido. <em>Obrigada.</em></h2><p class="prose" id="okp"></p><div class="cta" id="okc"><a class="btn btn-gold" id="pagar" target="_blank" rel="noopener"></a></div><p class="note" id="okw" data-i18n="ok.wise">Prefere Wise? Envie para <strong>@cintiag41</strong>.</p></div></section>
 <section><div class="prose"><h2 data-i18n="q.t">Antes de <em>escolher</em></h2><details><summary data-i18n="q1">Sol, Lua ou ascendente: por qual começo?</summary><p data-i18n="a1">Pelo ascendente, se você souber a hora em que nasceu: é ele que mostra onde, na vida concreta, o ano acontece. Sem a hora, comece pelo Sol. E, se quiser as três vozes, escolha o trio.</p></details><details><summary data-i18n="q2">É uma leitura pessoal?</summary><p data-i18n="a2">É um caderno por signo, o mesmo para todas as pessoas com aquele signo. Para uma leitura escrita a partir do seu mapa inteiro, veja as <a href="index.html#offerings">leituras</a>.</p></details><details><summary data-i18n="q3">E se o preço for uma barreira?</summary><p data-i18n="a3">Escreva para <a href="mailto:cinwicca@gmail.com">cinwicca@gmail.com</a>. Há espaço para valores solidários, sem precisar explicar.</p></details><p class="note" data-i18n="disc">Um instrumento de contemplação, não de previsão. Não substitui orientação médica, psicológica, jurídica ou financeira.</p></div></section>
 </main>
-<footer><span>© 2026 Cintia de Godoy · Cinwicca</span> · <a href="index.html">cinwicca.com</a></footer>
+<footer><span>© 2026 Cintia de Godoy · Cinwicca</span> · <a href="index.html">cinwicca.com</a> · <a href="privacidade.html">Privacidade · Privacy · Privacidad</a></footer>
 <script>
 const T={
 "pt": {
@@ -198,7 +198,8 @@ const T={
 "l.email": "O seu e-mail",
 "total": "Total",
 "send": "Enviar o pedido",
-"priv": "Uso estes dados só para preparar o seu pedido.",
+"priv": "Uso estes dados só para preparar e enviar o seu pedido. Não os vendo nem os uso para publicidade. Eles chegam a mim pela Netlify, que opera este formulário, e por e-mail; o pagamento é feito fora daqui, e nunca vejo o número do seu cartão. Apago os dados de nascimento 12 meses depois da entrega, ou antes, se você pedir. <a href=\"privacidade.html\" target=\"_blank\">Ler o aviso de privacidade completo</a>.",
+"privt": "Como uso os seus dados",
 "ok.t": "Recebi o seu pedido. <em>Obrigada.</em>",
 "ok.pay": "Para concluir, faça o pagamento abaixo. O PDF chega ao seu e-mail em até 48 horas depois dele.",
 "ok.mail": "Escrevo em breve com os dados para o pagamento. O PDF chega ao seu e-mail em até 48 horas depois dele.",
@@ -277,7 +278,8 @@ const T={
 "l.email": "Your email",
 "total": "Total",
 "send": "Send my order",
-"priv": "I use these details only to prepare your order.",
+"priv": "I use these details only to prepare and send your order. I do not sell them or use them for advertising. They reach me through Netlify, which runs this form, and by email; payment happens elsewhere, and I never see your card number. I delete birth details 12 months after delivery, or sooner if you ask. <a href=\"privacidade.html\" target=\"_blank\">Read the full privacy notice</a>.",
+"privt": "How I use your details",
 "ok.t": "Your order has arrived. <em>Thank you.</em>",
 "ok.pay": "To complete it, please pay below. The PDF reaches your inbox within 48 hours of payment.",
 "ok.mail": "I will write shortly with the payment details. The PDF reaches your inbox within 48 hours of payment.",
@@ -356,7 +358,8 @@ const T={
 "l.email": "Tu correo",
 "total": "Total",
 "send": "Enviar el pedido",
-"priv": "Uso estos datos solo para preparar tu pedido.",
+"priv": "Uso estos datos solo para preparar y enviar tu pedido. No los vendo ni los uso para publicidad. Me llegan a través de Netlify, que gestiona este formulario, y por correo; el pago se hace fuera de aquí y nunca veo el número de tu tarjeta. Borro los datos de nacimiento 12 meses después de la entrega, o antes si me lo pides. <a href=\"privacidade.html\" target=\"_blank\">Leer el aviso de privacidad completo</a>.",
+"privt": "Cómo uso tus datos",
 "ok.t": "He recibido tu pedido. <em>Gracias.</em>",
 "ok.pay": "Para terminar, haz el pago aquí abajo. El PDF llega a tu correo en un máximo de 48 horas después.",
 "ok.mail": "Te escribo pronto con los datos para el pago. El PDF llega a tu correo en un máximo de 48 horas después.",
@@ -404,7 +407,7 @@ $('ped').addEventListener('submit',e=>{e.preventDefault();const o=val('opcao'),c
  carta=()=>{location.href='mailto:cinwicca@gmail.com?subject='+encodeURIComponent('2027 por signo')+'&body='+encodeURIComponent([...new FormData($('ped'))].filter(x=>x[1]&&!/^(form-name|bot-field)$/.test(x[0])).map(x=>x.join(': ')).join('\n'));done()};
  if(!location.protocol.startsWith('http'))return carta();
  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:dados}).then(r=>r.ok?done():carta()).catch(carta)});
-let ini='pt';try{ini=localStorage.getItem('sb_lang')||(navigator.language||'pt').slice(0,2).toLowerCase()}catch(e){}setLang(ini);
+let ini='pt';try{ini=localStorage.getItem('sb_lang')||(navigator.language||'pt').slice(0,2).toLowerCase()}catch(e){}setLang(ini);if(new URLSearchParams(location.search).get('presente')){$('presente').checked=true;ver();if(location.hash==='#pedido')addEventListener('load',()=>$('pedido').scrollIntoView())}
 // céu estrelado
 const c = document.getElementById('cosmos'), x = c.getContext('2d'); let W, H; const St = [];
 function rs(){ W = c.width = innerWidth; H = c.height = innerHeight; } rs(); addEventListener('resize', rs);

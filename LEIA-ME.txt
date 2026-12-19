@@ -1,0 +1,13 @@
+OS DOZE HORIZONTES 2027 · arquivos para o site
+
+1. GitHub > cinwicca-site > Add file > Upload files.
+2. Envie TODOS os arquivos desta pasta (menos este LEIA-ME) num só commit.
+   index.html e i18n.js substituem os atuais; os outros são novos.
+3. No Netlify, dispare o deploy manualmente.
+4. Netlify > Forms: o formulário novo chama-se "horizontes-2027". Ative o aviso por e-mail para ele.
+5. Faça um pedido de teste em cinwicca.com/2027-por-signo.html
+
+NÃO envie os PDFs pagos nem o Montador do Trio para o GitHub: o repositório é público.
+As duas amostras grátis podem ir.
+
+Preços e links da Stripe: no começo de 2027-por-signo.html, nas linhas com a marca ✦.

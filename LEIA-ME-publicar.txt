@@ -1,0 +1,19 @@
+CINWICCA · novo site em páginas · 21 de dezembro de 2026
+
+PUBLICAR
+1. GitHub > cinwicca-site > Add file > Upload files: arraste todos os arquivos desta pasta e confirme em um único commit.
+2. Não apague nada do que já está lá. Mantenha as pastas almanac e samples como pastas. Os arquivos antigos que vêm aqui substituem os de mesmo nome: só o topo mudou, para trazer o menu fixo.
+3. Netlify: acione o deploy manualmente.
+4. Netlify > Forms: envie um pedido de teste em begin.html e confira se chegou.
+
+VOLTAR ATRÁS
+Netlify > Deploys > escolha o deploy anterior > Publish deploy.
+
+POP-UPS (site.js)
+NATAL_ESPERA = segundos antes de aparecer. NATAL_DESCANSO = dias até poder voltar.
+ESPERA e DESCANSO = o mesmo para a carta mensal.
+O de Natal some sozinho depois de 6 de janeiro de 2027.
+
+MENU DAS PÁGINAS ANTIGAS: menu.js.
+TEXTOS NOVOS: i18n-pages.js, nas três línguas, lado a lado.
+FOTOS: cin-hero.jpg (abertura), cin-sobre.jpg (perfil), cin-retrato.jpg (Sobre mim). CÉU: cinwicca-noite.jpg.

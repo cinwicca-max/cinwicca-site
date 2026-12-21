@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Begin your reading · Cinwicca</title>
+<meta name="description" content="Request a reading with Cintia de Godoy.">
+<meta property="og:title" content="Begin your reading · Cinwicca"><meta property="og:description" content="Request a reading with Cintia de Godoy."><meta property="og:image" content="https://cinwicca.com/hero_v2.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>
+  /* Christmas offer: 40% off written readings until the end of 6 January 2027 (UK time) */
+  window.__xmas = Date.now() < Date.UTC(2027, 0, 7, 0, 0, 0);
+  if (!window.__xmas) document.documentElement.classList.add('no-xmas');
+</script>
+</head>
+<body class="">
+<div class="sky" aria-hidden="true"></div><canvas id="cosmos"></canvas>
+<nav>
+  <div class="nav-main">
+  <a class="nav-brand" href="index.html"><span class="seal" aria-hidden="true"></span>Cinwicca</a>
+  <div class="nav-right">
+    <div class="nav-links" id="menu">
+      <a href="2027-por-signo.html" data-i18n="nav.y27"></a>
+      <a href="about.html" data-i18n="nav.about"></a>
+      <a href="readings.html" data-i18n="nav.offerings"></a>
+      <a href="samples.html" data-i18n="nav.samples"></a>
+      <a href="voices.html" data-i18n="nav.testimonials"></a>
+      <a href="writing.html" data-i18n="nav.blog"></a>
+      <a href="almanac/index.html" data-i18n="nav.almanac"></a>
+      <a href="shop.html" data-i18n="nav.shop"></a>
+      <a class="nav-begin" href="begin.html" data-i18n="nav.begin" aria-current=page></a>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button data-lang="en" class="active">EN</button><button data-lang="pt">PT</button><button data-lang="es">ES</button>
+    </div>
+  </div></div>
+</nav>
+<main>
+<header class="phead night"><div class="wrapper"><div class="orb" aria-hidden="true"></div><span class="section-label" data-i18n="form.label"></span><h1><span data-i18n="form.title1"></span><em data-i18n="form.title2"></em></h1><p data-i18n="form.intro"></p></div></header>
+<section class="band paper" id="form"><div class="wrapper-sm"><form class="soul-form reveal" id="soulForm" name="soul-path" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="soul-path">
+      <p style="display:none;"><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
+      <div class="form-group">
+        <label class="form-label" for="email"><span data-i18n="form.email">Email Address</span> <span class="req">*</span></label>
+        <input class="form-input" type="email" id="email" name="email" data-i18n-ph="form.email.ph" placeholder="your@email.com" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="name"><span data-i18n="form.name">Your Name</span> <span class="req">*</span></label>
+          <input class="form-input" type="text" id="name" name="name" data-i18n-ph="form.name.ph" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="dob"><span data-i18n="form.dob">Date of Birth</span> <span class="req">*</span></label>
+          <input class="form-input" type="text" id="dob" name="dob" placeholder="DD / MM / YYYY">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="pob"><span data-i18n="form.pob">Place of Birth</span> <span class="req">*</span></label>
+          <input class="form-input" type="text" id="pob" name="pob" data-i18n-ph="form.pob.ph" placeholder="City, Country">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="tob" data-i18n="form.tob">Time of Birth</label>
+          <span class="form-hint" data-i18n="form.tob.hint">As accurate as possible — even an approximate time helps.</span>
+          <input class="form-input" type="text" id="tob" name="tob" data-i18n-ph="form.tob.ph" placeholder="e.g. 14:35 or 'around 2pm'">
+        </div>
+      </div>
+
+      <hr class="form-divider">
+
+      <div class="form-group">
+        <label class="form-label"><span data-i18n="form.service">What are you looking for?</span> <span class="req">*</span></label>
+        <span class="form-hint" data-i18n="form.service.hint">Choose the offering that resonates most deeply with you right now.</span>
+        <div class="services-radio" id="svcRadios">
+          <div class="service-radio-item">
+            <input type="radio" name="service" id="s1" value="area" data-key="area">
+            <label class="service-radio-label" for="s1">
+              <span class="srl-name" data-i18n="svc.area.name"></span>
+              <span class="srl-desc" data-i18n="svc.area.short"></span>
+            </label>
+          </div>
+          <div class="service-radio-item">
+            <input type="radio" name="service" id="s2" value="one" data-key="one">
+            <label class="service-radio-label" for="s2">
+              <span class="srl-name" data-i18n="svc.one.name"></span>
+              <span class="srl-desc" data-i18n="svc.one.short"></span>
+            </label>
+          </div>
+          <div class="service-radio-item">
+            <input type="radio" name="service" id="s3" value="soul" data-key="soul">
+            <label class="service-radio-label" for="s3">
+              <span class="srl-name" data-i18n="svc.soul.name"></span>
+              <span class="srl-desc" data-i18n="svc.soul.short"></span>
+            </label>
+          </div>
+          <div class="service-radio-item">
+            <input type="radio" name="service" id="s4" value="solar" data-key="solar">
+            <label class="service-radio-label" for="s4">
+              <span class="srl-name" data-i18n="svc.solar.name"></span>
+              <span class="srl-desc" data-i18n="svc.solar.short"></span>
+            </label>
+          </div>
+          <div class="service-radio-item">
+            <input type="radio" name="service" id="s5" value="child" data-key="child">
+            <label class="service-radio-label" for="s5">
+              <span class="srl-name" data-i18n="svc.child.name"></span>
+              <span class="srl-desc" data-i18n="svc.child.short"></span>
+            </label>
+          </div>
+          <div class="service-radio-item">
+            <input type="radio" name="service" id="s6" value="follow" data-key="follow">
+            <label class="service-radio-label" for="s6">
+              <span class="srl-name" data-i18n="svc.follow.name"></span>
+              <span class="srl-desc" data-i18n="svc.follow.short"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="gift-box" id="giftBox">
+          <label class="gb-check"><input type="checkbox" id="isGift" name="is-gift" value="yes"> <span data-i18n="form.gift">This reading is a gift</span></label>
+          <div class="gb-fields">
+            <span class="form-hint" data-i18n="form.gift.hint"></span>
+            <input class="form-input" type="text" id="giftFor" name="gift-for" data-i18n-ph="form.gift.for.ph" placeholder="Name of the person receiving it">
+            <input class="form-input" type="text" id="giftFrom" name="gift-from" data-i18n-ph="form.gift.from.ph" placeholder="From (as it should appear on the card)" style="margin-top:.6rem;">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group" id="formatGroup">
+        <label class="form-label"><span data-i18n="form.format">Format</span> <span class="req">*</span></label>
+        <span class="form-hint" data-i18n="form.format.hint"></span>
+        <div class="services-radio">
+          <div class="service-radio-item" id="fmtWItem">
+            <input type="radio" name="format" id="fmtW" value="written">
+            <label class="service-radio-label" for="fmtW">
+              <span class="srl-name" data-i18n="fmt.written">Written · PDF</span>
+              <span class="srl-price" id="fmtWPrice"></span>
+            </label>
+          </div>
+          <div class="service-radio-item">
+            <input type="radio" name="format" id="fmtS" value="session">
+            <label class="service-radio-label" for="fmtS">
+              <span class="srl-name" id="fmtSName" data-i18n="fmt.session">Written + live session</span>
+              <span class="srl-price" id="fmtSPrice"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <hr class="form-divider">
+
+      <div class="form-group">
+        <label class="form-label" for="lifeNow"><span data-i18n="form.lifenow">Where are you in your life?</span> <span class="req">*</span></label>
+        <span class="form-hint" data-i18n="form.lifenow.hint">What are your repeating patterns? Your struggles and concerns? Your places of joy?</span>
+        <textarea class="form-textarea" id="lifeNow" name="lifeNow" rows="4" data-i18n-ph="form.lifenow.ph" placeholder="Share as openly as you feel called to..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="priorKnowledge"><span data-i18n="form.prior">Do you know your Human Design, Astro-Chart, or anything about your numbers?</span> <span class="req">*</span></label>
+        <span class="form-hint" data-i18n="form.prior.hint">No prior knowledge needed — this just helps me understand where to begin with you.</span>
+        <textarea class="form-textarea" id="priorKnowledge" name="priorKnowledge" rows="3" data-i18n-ph="form.prior.ph" placeholder="e.g. I know I'm a Scorpio rising, Projector type... or 'I know nothing at all'"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="expectations" data-i18n="form.expect">What are your expectations?</label>
+        <span class="form-hint" data-i18n="form.expect.hint">Which area of life would you like the most attention on?</span>
+        <textarea class="form-textarea" id="expectations" name="expectations" rows="3" data-i18n-ph="form.expect.ph" placeholder="Relationships, career, purpose, family, health, spirituality..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="freeSpace" data-i18n="form.free">Your free space</label>
+        <span class="form-hint" data-i18n="form.free.hint">Use this as it pleases you. You can begin your Self–Soul exploration here — and you don't need to make sense. This is a place for you to feel seen and heard.</span>
+        <textarea class="form-textarea" id="freeSpace" name="freeSpace" rows="5" data-i18n-ph="form.free.ph" placeholder="Whatever wishes to be said..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="needSupport" data-i18n="form.support">Would you like to discuss a sliding scale or concession?</label>
+        <span class="form-hint" data-i18n="form.support.hint">If cost feels like a barrier, please mention it here — gently, without explanation. We'll find a way.</span>
+        <textarea class="form-textarea" id="needSupport" name="needSupport" rows="2" data-i18n-ph="form.support.ph" placeholder="A simple 'yes, please' is enough."></textarea>
+      </div>
+
+      <div class="payment-inline">
+        <div>
+          <div class="payment-inline-title" data-i18n="form.pay">Payment</div>
+          <p data-i18n="form.pay.body">After submitting, please send payment via <strong>PayPal</strong> to <code>cinwicca@gmail.com</code> or <strong>Wise</strong> to <code>@cintiag41</code>. Your reading is confirmed once payment is received.</p>
+        </div>
+        <a href="https://paypal.me/cinwicca?country.x=GB&locale.x=en_GB" target="_blank" rel="noopener" class="btn-secondary" style="white-space:nowrap;" data-i18n="form.pay.btn">Pay via PayPal ↗</a>
+      </div>
+
+      <div class="priv-box"><h4 data-i18n="priv.soul.t">How I use what you share</h4><p data-i18n="priv.soul.b">I use these details only to prepare your reading and to reply to you. I do not sell them or use them for advertising. They reach me through Netlify, which runs this form, and by email. I prepare readings with digital tools, including artificial intelligence. I delete your birth details and answers 12 months after I deliver the reading, or sooner if you ask. <a href="privacidade.html" target="_blank">Read the full privacy notice</a>.</p>
+        <label class="priv-ck"><input type="checkbox" id="dataConsent" name="data-consent" value="yes" required><span data-i18n="priv.soul.c">I agree that Cinwicca may use what I choose to write here to prepare my reading, including anything personal about health, beliefs or relationships. I can withdraw this at any time.</span></label></div>
+      <div class="form-submit-wrap">
+        <button type="submit" class="btn-primary" style="font-size:0.82rem; padding:1.15rem 3rem; border:0;" data-i18n="form.submit">Send My Soul Request</button>
+        <p class="form-note" data-i18n="form.note">Your responses are held in full confidentiality and deep respect.<br>Cinwicca will be in touch within 48 hours to confirm your session.<br>Sliding scale and concession available — <a href="mailto:cinwicca@gmail.com">enquire by email</a>.</p>
+      </div>
+    </form>
+
+    <div class="form-success" id="formSuccess">
+      <div class="form-success-mark">✦</div>
+      <h3 data-i18n="success.title">Your request has been received.</h3>
+      <p data-i18n="success.body">Thank you for trusting this space.<br>Cinwicca will be in touch within 48 hours to confirm your session.<br><br><em>Remember to complete payment via PayPal or Wise to secure your reading.</em></p>
+    </div>
+  </div></section>
+<section class="band night close"><div class="wrapper"><figure class="cw-photo cw-wide" style="max-width:560px"><div class="cw-frame"><img src="cin-espiral.jpg" alt="Cintia de Godoy" width="1000" height="800" loading="lazy"></div><figcaption data-i18n="photo.form"></figcaption></figure></div></section>
+
+</main>
+<footer>
+  <div class="orb" aria-hidden="true"></div>
+  <div class="footer-brand">Cinwicca</div>
+  <div class="footer-sub" data-i18n="footer.sub"></div>
+  <div class="footer-links">
+    <a href="care.html#copyright" data-i18n="care.c"></a>
+    <a href="care.html#data" data-i18n="care.d"></a>
+    <a href="care.html#safety" data-i18n="care.s"></a>
+    <a href="#nl" data-nl-open data-i18n="nav.letter"></a>
+    <a href="mailto:cinwicca@gmail.com" data-i18n="nav.contact"></a>
+    <a href="privacidade.html" data-i18n="nav.privacy"></a>
+  </div>
+  <div class="footer-copy"><span data-i18n="footer.copy"></span></div>
+</footer>
+<dialog class="nl xm" id="xm" aria-labelledby="xmT"><div class="nl-in"><button type="button" class="nl-x" data-xm-close aria-label="Close">×</button>
+<a class="xm-fan" href="2027-por-signo.html" tabindex="-1" aria-hidden="true"><img src="2027-capa-8-en.jpg" data-y27="8" alt=""><img src="2027-capa-10-en.jpg" data-y27="10" alt=""><img src="2027-capa-full-en.jpg" data-y27="full" alt=""></a>
+<p class="nl-eb" data-i18n="xmas.eyebrow"></p><h2 id="xmT" tabindex="-1" autofocus data-i18n="xmas.title"></h2>
+<p data-i18n="xm.body"></p><p class="nl-t" data-i18n="xm.until"></p>
+<a class="nl-go" href="readings.html#christmas" data-i18n="xm.cta"></a><a class="xm-2" href="2027-por-signo.html?presente=1#pedido" data-i18n="xm.cta2"></a>
+<button type="button" class="nl-no" data-xm-close data-i18n="nl.later"></button></div></dialog>
+<dialog class="nl" id="nl" aria-labelledby="nlT"><div class="nl-in"><button type="button" class="nl-x" data-nl-close aria-label="Close">×</button><div class="nl-seal" aria-hidden="true"></div>
+<form id="nlForm" name="carta-mensal" method="POST" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="carta-mensal"><p hidden><label>Leave empty <input name="bot-field"></label></p><input type="hidden" name="language" id="nlLang">
+<p class="nl-eb" data-i18n="nl.eyebrow">A letter, once a month</p><h2 id="nlT" tabindex="-1" autofocus data-i18n="nl.title">The planets never write. <em>I do.</em></h2><p data-i18n="nl.body">Once a month I send a short letter: a taste of the month ahead, the dates worth circling, and what is new on the site. Just the one. Even Mercury, for all his blessings, is growing weary of email <span style="white-space:nowrap">bombardment. <span class="merc" role="img" aria-label="Mercury, winking"></span></span></p>
+<p class="nl-t" id="nlTaste"><span data-i18n="nl.taste">A taste of what’s coming</span><b id="nlM" style="font-weight:500"></b></p>
+<div class="nl-f"><div><label for="nlName" data-i18n="nl.name">First name, if you like</label><input id="nlName" name="name" autocomplete="given-name"></div><div><label for="nlEmail" data-i18n="nl.email">Your email</label><input id="nlEmail" name="email" type="email" autocomplete="email" required></div></div>
+<p id="nlErr" role="alert" hidden data-i18n="nl.err" style="color:#7a2f22;margin-top:.5rem">That didn’t go through. Please try again, or write to <a href="mailto:cinwicca@gmail.com">cinwicca@gmail.com</a>.</p>
+<button class="nl-go" type="submit" data-i18n="nl.send">Yes, write to me</button><button type="button" class="nl-no" data-nl-close data-i18n="nl.later">Not now, thank you</button><p class="nl-p" data-i18n="nl.priv">I use your email only to send you this letter. Leave whenever you like, no hard feelings. <a href="privacidade.html" target="_blank">Privacy notice</a></p></form>
+<div id="nlOk" hidden><h2 tabindex="-1" data-i18n="nl.ok.t">Lovely. <em>You’re on the list.</em></h2><p data-i18n="nl.ok.b">My next letter will find its way to you. If it gets lost, do look in your spam folder; the stars have no influence there.</p><button type="button" class="nl-go" data-nl-close data-i18n="nl.close">Close</button></div></div></dialog>
+<script src="i18n.js"></script>
+<script src="i18n-pages.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
